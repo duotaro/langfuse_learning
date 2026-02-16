@@ -226,12 +226,12 @@ which python
 
 ## 学習チェックリスト
 
-- [ ] `simple_trace.py` を実行し、ダッシュボードで確認した
-- [ ] `nested_spans.py` を実行し、親子関係を理解した
-- [ ] `with_metadata.py` を実行し、メタデータの活用方法を理解した
-- [ ] `realistic_example.py` を実行し、実践的な使い方を理解した
-- [ ] 各トレースの構造をダッシュボードで確認できた
-- [ ] `flush()` の役割を理解した
-- [ ] `start_as_current_span()` と `start_as_current_generation()` の違いを理解した
+- [x] `simple_trace.py` を実行し、ダッシュボードで確認した
+- [x] `nested_spans.py` を実行し、親子関係を理解した
+- [x] `with_metadata.py` を実行し、メタデータの活用方法を理解した
+- [x] `realistic_example.py` を実行し、実践的な使い方を理解した
+- [x] 各トレースの構造をダッシュボードで確認できた
+- [x] `flush()` の役割を理解した
+- [x] `start_as_current_span()` と `start_as_current_generation()` の違いを理解した
 
 すべてチェックできたら、Phase 1完了です！

@@ -47,6 +47,19 @@ langfuse/
 3. **Phase 3: 実践** - 実際のLLMアプリケーションとの統合
 4. **Phase 4: 応用** - チーム運用とベストプラクティス
 
+
+## 仮想環境の準備
+```bash
+# 仮想環境（.venvフォルダ）を作成
+python3 -m venv .venv
+
+# 仮想環境を有効化（これが 'node_modules' をパスに通す作業に近い）
+source .venv/bin/activate
+
+# （参考）仮想環境を終了する場合
+deactivate
+```
+
 ## 参考リンク
 
 - [Langfuse公式ドキュメント](https://langfuse.com/docs)
